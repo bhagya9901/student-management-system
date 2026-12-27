@@ -1,0 +1,54 @@
+.display-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+table {
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    border: 1px solid black;
+    font-size: 20px;
+    text-align: center;
+    padding: 10px;
+}
+
+table th {
+    background-color: #333;
+    color: white;
+}
+
+table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.form-container form label {
+    font-size: 20px;
+}
+
+.form-container form input {
+    height: 40px;
+    width: 250px;
+    border-radius: 5px;
+    padding-left: 10px;
+    font-size: 18px;
+}

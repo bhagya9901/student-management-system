@@ -1,0 +1,25 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}UPDATE{% endblock title %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+{% endblock extra_css %}
+
+{% block content %}
+
+<div class="form-container">
+
+    <h1>Fill in the details below</h1>
+
+    {% inlcude 'partial/form.html' %}
+
+
+
+    
+
+</div>
+
+{% endblock content %}

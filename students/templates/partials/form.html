@@ -1,0 +1,24 @@
+<form action="" method="POST">
+        {% csrf_token %}
+
+        <label>Name</label><br>
+        <input type="text" placeholder="Enter student's Name" name="name" value="{{student.name}}"><br><br>
+
+        <label>Roll no</label><br>
+        <input type="number" placeholder="Enter student's roll no" name="roll_no" value="{{student.roll_no}}"><br><br>
+
+        <label>Marks</label><br>
+        <input type="number" placeholder="Enter student's marks" name="marks" value="{{student.marks}}" ><br><br>
+
+        <label>Subjects</label><br>
+        <input type="text" placeholder="Enter student's subjects" name="subjects" value="{{student.subjects}}"><br><br>
+
+        <label>Email</label><br>
+        <input type="email" placeholder="Enter student's email" name="email" value="{{student.email}}" ><br><br>
+
+        <label>Address</label><br>
+        <input type="text" placeholder="Enter student's address" name="address"  value="{{student.address}}"><br><br>
+
+        <button type="submit">{{ action }}</button>
+
+    </form>
